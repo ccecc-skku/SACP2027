@@ -27,7 +27,7 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#fff;line-height:1.55}a{color:inherit;text-decoration:none}.serif{font-family:Georgia,"Times New Roman",serif}.wrap{max-width:1480px;margin:auto;padding:0 42px}
 header{height:78px;display:flex;align-items:center;background:#fff;border-bottom:1px solid #edf0f4;position:sticky;top:0;z-index:50}.nav{display:flex;align-items:center;justify-content:space-between;width:100%;gap:28px}.brandbox{display:flex;align-items:center;gap:18px;white-space:nowrap}.brand{font-family:Georgia,serif;font-size:36px;letter-spacing:.01em;color:var(--navy);font-weight:700}.brand span{color:var(--gold);font-weight:500;font-size:.78em;letter-spacing:.02em}.conference-tag{border-left:1px solid var(--line);padding-left:18px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);font-weight:800;line-height:1.3}.conference-tag small{display:block;font-size:9px;letter-spacing:.11em;margin-top:3px;font-weight:600}.navlinks{display:flex;align-items:center;gap:26px;font-size:12px;font-weight:800;color:var(--navy);text-transform:uppercase}.navlinks a:hover{color:var(--gold)}.navcta{padding:12px 18px;background:var(--navy);color:#fff;border-radius:4px}
 .hero{position:relative;background:linear-gradient(90deg,#f5f8fb 0%,#fff 44%,#f4f7fa 100%);overflow:hidden}.hero-grid{display:grid;grid-template-columns:43% 57%;min-height:520px}.hero-copy{padding:58px 34px 82px max(42px,calc((100vw - 1480px)/2 + 42px));display:flex;flex-direction:column;justify-content:center;position:relative;z-index:3;background:linear-gradient(90deg,#f8fbfd 0%,rgba(255,255,255,.98) 74%,rgba(255,255,255,.25) 100%)}.hero-org{font-family:Georgia,serif;font-size:34px;line-height:1.17;color:var(--navy);font-weight:700;text-transform:uppercase;letter-spacing:.01em;margin-bottom:14px}.hero-annual{font-size:22px;letter-spacing:.18em;color:var(--gold);font-weight:800;text-transform:uppercase;margin-bottom:14px}.gold-rule{width:90px;height:2px;background:var(--gold);margin:0 0 18px}.hero-theme{font-family:Georgia,serif;font-style:italic;color:var(--navy);font-size:31px;line-height:1.25;margin-bottom:28px}.hero-details{display:flex;gap:34px;align-items:center;margin-bottom:24px}.meta{display:flex;align-items:center;gap:12px;color:var(--navy);font-size:14px;font-weight:800;text-transform:uppercase;letter-spacing:.02em}.meta+.meta{padding-left:28px;border-left:1px solid #bfc8d2}.icon{width:34px;height:34px;border-radius:50%;background:var(--navy);color:white;display:grid;place-items:center;font-size:15px;flex:0 0 auto}.meta small{display:block;font-size:11px;color:#40526b;font-weight:600;margin-top:2px}.actions{display:flex;gap:14px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 24px;border-radius:4px;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.03em;border:1px solid var(--gold)}.btn.primary{background:var(--navy);border-color:var(--navy);color:#fff}.btn.secondary{background:#fff;color:var(--gold)}.hero-image{position:relative;min-height:520px;background-image:url(images/myeongnyundang.png);background-size:cover;background-position:center center}.hero-image:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.48),rgba(255,255,255,0) 22%)}
-.dates-wrap{position:relative;z-index:8;margin-top:-40px}.datebar{max-width:1400px;margin:auto;background:#fff;border:1px solid #e3e7ec;box-shadow:var(--shadow);border-radius:10px;display:grid;grid-template-columns:300px repeat(6,1fr);overflow:hidden}.date-label{background:var(--navy);color:#fff;padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:800;text-transform:uppercase;font-size:13px;clip-path:polygon(0 0,92% 0,100% 100%,0 100%)}
+.dates-wrap{position:relative;z-index:8;margin-top:-40px}.datebar{max-width:1400px;margin:auto;background:#fff;border:1px solid #e3e7ec;box-shadow:var(--shadow);border-radius:10px;display:grid;grid-template-columns:300px repeat(7,minmax(0,1fr));overflow:hidden}.date-label{background:var(--navy);color:#fff;padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:800;text-transform:uppercase;font-size:13px;clip-path:polygon(0 0,92% 0,100% 100%,0 100%)}
 .date-label-title{display:flex;align-items:center;gap:10px;white-space:nowrap}.calendar-open{border:1px solid rgba(255,255,255,.68);background:#fff;color:var(--navy);padding:9px 11px;border-radius:4px;font:inherit;font-size:10px;line-height:1.2;font-weight:800;text-transform:uppercase;letter-spacing:.025em;cursor:pointer;white-space:nowrap}.calendar-open:hover{background:#fff7e5;color:#8d681f}.calendar-open:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .calendar-modal[hidden]{display:none}.calendar-modal{position:fixed;inset:0;z-index:1000;background:rgba(5,25,49,.68);display:grid;place-items:center;padding:20px}.calendar-dialog{width:min(560px,100%);background:#fff;border-radius:10px;box-shadow:0 24px 70px rgba(0,0,0,.28);padding:28px;color:var(--ink)}.calendar-dialog-head{display:flex;justify-content:space-between;gap:18px;align-items:flex-start;border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:18px}.calendar-dialog h2{font-family:Georgia,serif;color:var(--navy);margin:0;font-size:27px}.calendar-close{width:38px;height:38px;border:1px solid var(--line);background:#fff;border-radius:50%;font-size:24px;line-height:1;cursor:pointer;color:var(--navy)}.calendar-event{padding:13px 15px;background:#f7f8fa;border-left:4px solid var(--gold);margin-bottom:18px;font-size:13px}.reminder-set{border:0;padding:0;margin:0 0 19px}.reminder-set legend{font-weight:800;color:var(--navy);margin-bottom:9px}.reminder-option{display:flex;align-items:center;gap:10px;padding:8px 0;font-size:14px}.reminder-option input{width:18px;height:18px;accent-color:var(--navy)}.calendar-note{font-size:12px;color:var(--muted);margin:0 0 18px}.calendar-actions{display:flex;gap:10px;flex-wrap:wrap}.calendar-actions button,.calendar-actions a{cursor:pointer}.calendar-status{min-height:1.4em;margin-top:12px;color:var(--navy);font-size:12px;font-weight:700}.date-item{padding:22px 18px;border-left:1px solid var(--line);text-align:center;display:flex;flex-direction:column;justify-content:center;min-height:86px}.date-item strong{font-size:13px;color:var(--navy);text-transform:uppercase}.date-item span{font-size:11px;color:#353f4e;margin-top:5px}.date-item:last-child strong{color:var(--gold);font-size:15px}
 .overview{padding:40px 0 30px}.summary-grid{display:grid;grid-template-columns:1.05fr 1.08fr .95fr;gap:0;border-bottom:1px solid var(--line)}.summary-col{padding:0 34px 34px;border-right:1px solid var(--line)}.summary-col:first-child{padding-left:0}.summary-col:last-child{border-right:0;padding-right:0}.section-head{font-family:Georgia,serif;color:var(--navy);font-size:22px;margin:0 0 18px;text-transform:uppercase;letter-spacing:.01em}.section-head:after{content:"";display:block;width:42px;height:2px;background:var(--gold);margin-top:10px}.summary-col p{font-family:Georgia,serif;font-size:14px;line-height:1.75;margin:0 0 10px}.learn{font-size:12px;font-weight:800;text-transform:uppercase;color:var(--gold);letter-spacing:.04em}.keynote-row{display:grid;grid-template-columns:1fr 1fr;gap:20px}.person{display:grid;grid-template-columns:90px 1fr;gap:15px;align-items:center}.portrait{width:90px;height:110px;border-radius:6px;background:linear-gradient(145deg,#e6e8eb,#fafafa);border:1px solid #d9dde2;display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:28px;color:var(--navy)}.person .role{font-size:11px;color:var(--gold);font-weight:800;text-transform:uppercase;line-height:1.35}.person .name{font-family:Georgia,serif;font-size:18px;font-weight:700;color:var(--navy);margin:6px 0 3px}.person .affil{font-size:12px}.cfp-block p{font-family:Georgia,serif;font-size:14px}.deadline{font-weight:800;margin:12px 0 18px!important}.small-actions{display:flex;gap:10px;flex-wrap:wrap}.small-actions .btn{padding:11px 15px;font-size:10px}
@@ -108,10 +108,7 @@ section[id],.dates-wrap[id],.summary-col[id]{scroll-margin-top:98px}
 @media(max-width:580px){.walking-steps{grid-template-columns:1fr}.walking-guide-head{display:block}}
 </style>
 
-<!-- PayPal Hosted Buttons SDK -->
-<script
-  src="https://www.paypal.com/sdk/js?client-id=BAAZ5s351j75JSKqO00ZMqB5GVGHbaPpAmKajmPsfqBjUxFAJioy4iCxecN8w6rm2EokDacJoKpt_moF1A&components=hosted-buttons&currency=USD&disable-funding=card,credit,paylater,venmo">
-</script>
+
 
 
 <style>
@@ -248,12 +245,24 @@ section[id],.dates-wrap[id],.summary-col[id]{scroll-margin-top:98px}
 }
 </style>
 
+<style>
+#registration [hidden]{display:none!important}.reg-layout{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:start;margin-top:18px}.reg-deadline,.reg-help{color:var(--muted);font-size:13px}.reg-field{border:0;margin:0 0 18px;padding:0;min-width:0}.reg-field legend{color:var(--navy);font-weight:800;margin-bottom:10px}.reg-field label{display:flex;gap:10px;align-items:center;border:1px solid var(--line);padding:12px 14px;border-radius:5px;margin:8px 0;cursor:pointer}.reg-field input{accent-color:var(--navy);width:17px;height:17px;flex:none}.reg-field label span{margin-left:auto;font-weight:800}.reg-summary{background:#f7f8fa;border:1px solid var(--line);border-radius:7px;padding:20px}.reg-summary td:last-child,.reg-summary th:last-child{text-align:right;white-space:nowrap}.reg-total{font-size:18px}.reg-pay{width:min(100%,340px);min-height:46px;cursor:pointer;font-family:inherit}.reg-next{margin-top:20px}.registration-choice:disabled{opacity:.55;cursor:not-allowed}.registration-choice:focus-visible,.reg-pay:focus-visible{outline:2px solid var(--gold);outline-offset:3px}.membership-inline-form label{width:100%;display:block}.membership-inline-form select{display:block}.registration-panel h4{margin-bottom:8px}@media(max-width:850px){.reg-layout{grid-template-columns:1fr;gap:16px}.reg-pay{width:100%}}
+</style>
 </head>
 <body>
 <header><div class="wrap nav"><div class="brandbox"><div class="brand">SACP <span>at SKKU, South Korea</span></div><div class="conference-tag">59th Annual Conference · 2027<small>Society for Asian and Comparative Philosophy</small></div></div><nav class="navlinks" id="siteNav"><a href="#about">About</a><a href="#dates">Dates</a><a href="#themes">Themes</a><a href="#keynotes">Keynotes</a><a href="#cfp">CFP</a><a href="#awards">Awards</a><a href="#registration">Registration</a><a href="#travel">Venue & Travel</a><a href="#contact">Contact</a><a class="navcta" href="#cfp">Submit a Proposal</a></nav><button class="mobile-menu" id="mobileMenuButton" type="button" aria-expanded="false" aria-controls="siteNav">Menu</button></div></header>
 <main>
 <section class="hero"><div class="hero-grid"><div class="hero-copy"><div class="hero-org">SACP 2027</div><div class="hero-annual">59th Annual Conference · SKKU</div><div style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#596579;font-weight:800;margin-top:-6px;margin-bottom:12px">Hosted with the Institute of Confucian Philosophy and Culture · Sungkyunkwan University</div><div class="gold-rule"></div><div class="hero-theme">Embodiment and Agency<br>Across Texts and Traditions</div><div class="hero-details"><div class="meta"><div class="icon">▣</div><div>June 4–7, 2027<small>Fri – Mon</small></div></div><div class="meta"><div class="icon">●</div><div>Sungkyunkwan University (SKKU)<small>Seoul, South Korea</small></div></div></div><div class="actions"><a class="btn primary" href="#cfp">Submit a Proposal</a><a class="btn secondary" href="#registration">Registration Info</a></div></div><div class="hero-image" role="img" aria-label="Myeongnyundang at Sungkyunkwan University"></div></div></section>
-<div class="dates-wrap" id="dates"><div class="datebar"><div class="date-label"><div class="date-label-title"><span>▣</span><span>Important Dates</span></div><button class="calendar-open" type="button" id="openCalendar" aria-haspopup="dialog" aria-controls="calendarModal">+ Add to Calendar</button></div><div class="date-item"><strong>Nov 15, 2026</strong><span>Proposal Deadline</span></div><div class="date-item"><strong>Nov 15, 2026</strong><span>Graduate Essay Deadline</span></div><div class="date-item"><strong>Dec 18, 2026</strong><span>Notification of Acceptance</span></div><div class="date-item"><strong>Feb 28, 2027</strong><span>Early Registration Deadline</span></div><div class="date-item"><strong>May 7, 2027</strong><span>Final Presenter Registration</span></div><div class="date-item"><strong>June 4–7, 2027</strong><span>Conference</span></div></div></div>
+<div class="dates-wrap" id="dates"><div class="datebar">
+  <div class="date-label"><div class="date-label-title"><span>▣</span><span>Important Dates</span></div><button class="calendar-open" type="button" id="openCalendar" aria-haspopup="dialog" aria-controls="calendarModal">+ Add to Calendar</button></div>
+  <div class="date-item"><strong>Nov 15, 2026</strong><span>Proposal Deadline</span></div>
+  <div class="date-item"><strong>Nov 15, 2026</strong><span>Graduate Essay Deadline</span></div>
+  <div class="date-item"><strong>Dec 18, 2026</strong><span>Notification of Acceptance</span></div>
+  <div class="date-item"><strong>Feb 28, 2027</strong><span>Early &amp; Presenter Registration Deadline</span></div>
+  <div class="date-item"><strong>Mar 1–May 7, 2027</strong><span>Late Registration · Non-presenting Attendees Only</span></div>
+  <div class="date-item"><strong>May 7, 2027</strong><span>Final Online Registration Deadline</span></div>
+  <div class="date-item"><strong>June 4–7, 2027</strong><span>Conference</span></div>
+</div></div>
 <section class="overview" id="about"><div class="wrap"><div class="summary-grid"><div class="summary-col"><h2 class="section-head">About the Conference</h2><p>Across Asian and comparative philosophical traditions, embodiment has long been central to questions of self, ethics, community, and the human relationship to the world.</p><p>At a time of rapid technological change, ecological crisis, and global uncertainty, this conference invites renewed reflection on how texts, traditions, and lived experience shape agency, responsibility, and philosophical dialogue across cultures.</p><a class="learn" href="#about-more">Learn More →</a></div><div class="summary-col" id="keynotes"><h2 class="section-head">Keynote Speakers</h2><div class="keynote-row"><div class="person keynote-linked"><a class="portrait portrait-photo" href="https://philosophy.fudan.edu.cn/philoenglish/86/98/c48705a755352/page2.htm" target="_blank" rel="noopener noreferrer" aria-label="View Professor Yong Huang's Fudan University profile"><img src="https://philosophy.fudan.edu.cn/_upload/article/images/c3/3c/1cc918d74ef5a8c500d2fa535a61/93ae5e3a-ee4b-418f-bd6c-0cc434550cf4_s.jpg" alt="Professor Yong Huang, Fudan University"></a><div><div class="role">East Asian Philosophy Keynote</div><div class="name"><a class="speaker-link" href="https://philosophy.fudan.edu.cn/philoenglish/86/98/c48705a755352/page2.htm" target="_blank" rel="noopener noreferrer">Professor Yong Huang</a></div><div class="affil"><a class="speaker-link subtle" href="https://philosophy.fudan.edu.cn/philoenglish/86/98/c48705a755352/page2.htm" target="_blank" rel="noopener noreferrer">Fudan University ↗</a></div></div></div><div class="person keynote-linked"><a class="portrait portrait-photo" href="https://philosophy.utoronto.ca/directory/elisa-freschi/" target="_blank" rel="noopener noreferrer" aria-label="View Professor Elisa Freschi's University of Toronto profile"><img src="https://philosophy.utoronto.ca/wp-content/uploads/elisa-freschi-utoronto-philosophy.jpg" alt="Professor Elisa Freschi, University of Toronto"></a><div><div class="role">South Asian Philosophy Keynote</div><div class="name"><a class="speaker-link" href="https://philosophy.utoronto.ca/directory/elisa-freschi/" target="_blank" rel="noopener noreferrer">Professor Elisa Freschi</a></div><div class="affil"><a class="speaker-link subtle" href="https://philosophy.utoronto.ca/directory/elisa-freschi/" target="_blank" rel="noopener noreferrer">University of Toronto ↗</a></div></div></div></div></div><div class="summary-col cfp-block"><h2 class="section-head">Call for Proposals</h2><p>We invite individual paper proposals and panel proposals. Submission via Qualtrics.</p><p class="deadline">Deadline: November 15, 2026</p><div class="small-actions"><a class="btn primary" href="https://qualtricsxmq2f9z9njk.qualtrics.com/jfe/form/SV_003MRrwBI1MwQ1U" target="_blank" rel="noopener noreferrer">Individual Paper Proposal</a><a class="btn secondary" href="https://qualtricsxmq2f9z9njk.qualtrics.com/jfe/form/SV_1U1V7f4PfcAhL1Q" target="_blank" rel="noopener noreferrer">Panel Proposal</a><a class="btn secondary" href="#cfp">View CFP</a></div></div></div><div class="detail-nav"><a href="#themes">Conference Themes</a><a href="#cfp">Submission Guidelines</a><a href="#awards">Graduate Awards</a><a href="#registration">Registration</a><a href="#travel">Venue & Travel</a></div></div></section>
 <section class="detail-section alt" id="themes"><div class="wrap"><h2 class="detail-title">Conference Themes</h2><p class="detail-lead">Possible topics include, but are not limited to:</p><div class="themes"><div class="theme"><b>Embodiment, Agency, and Lived Experience</b>Asian and comparative philosophies</div><div class="theme"><b>Texts, Traditions, and Philosophical Dialogue</b>Comparative approaches to texts and traditions</div><div class="theme"><b>Self, Ethics, and Community</b>Asian philosophical and religious perspectives</div><div class="theme"><b>Feminist, Decolonial, and Postcolonial Approaches</b>Embodiment and agency</div><div class="theme"><b>Technology and Artificial Intelligence</b>Human responsibility and agency</div><div class="theme"><b>Ecology and Planetary Justice</b>Human responsibility in a changing world</div><div class="theme"><b>Religion, Philosophy, and the Human Future</b>Cross-cultural engagements</div></div></div></section>
 <section class="detail-section" id="cfp"><div class="wrap"><h2 class="detail-title">Call for Proposals</h2>
@@ -270,178 +279,49 @@ section[id],.dates-wrap[id],.summary-col[id]{scroll-margin-top:98px}
 
   <p class="detail-lead">
     Conference registration is open to both presenters and non-presenting participants.
-    Presenters must also be current SACP members in order to participate in the conference and appear on the final program.
+    <strong>Accepted presenters must obtain or renew their SACP membership and complete conference registration by February 28, 2027.</strong>
+    Non-presenting attendees may register through May 7, 2027, subject to available capacity.
   </p>
 
   <div class="notice">
-    Choose the category that best describes your participation. The payment steps below will show only the fees that apply to you.
+    <strong>Important for accepted presenters:</strong> The presenter registration deadline is <strong>February 28, 2027</strong>.
+    All accepted presenters must obtain or renew their SACP membership <em>and</em> complete their conference registration by this date.
+    Failure to fulfill these requirements may result in withdrawal of acceptance and removal from the conference program.
+    Due to the exceptionally high number of submissions and limited conference capacity, this earlier deadline allows places to be offered to waitlisted applicants and the conference program to be finalized in advance.
   </div>
+  <p style="margin-top:18px">Choose the category that best describes your participation. The payment steps below will show only the fees that apply to you.</p>
 
-  <div class="registration-flow">
-    <div class="registration-choice-grid">
-      <button type="button" class="registration-choice" data-target="regular-presenter">
-        <h4>Regular Presenter</h4>
-        <p>Membership $50 + Early Registration $150</p>
-      </button>
-
-      <button type="button" class="registration-choice" data-target="student-presenter">
-        <h4>Student / Emeritus Presenter</h4>
-        <p>Membership $30 + Early Registration $30</p>
-      </button>
-
-      <button type="button" class="registration-choice" data-target="attendee-only">
-        <h4>Non-presenting Attendee</h4>
-        <p>Conference Registration only</p>
-      </button>
-    </div>
-
-    <div id="regular-presenter" class="registration-panel">
-      <h4>Regular Presenter</h4>
-      <p class="payment-total">Total required for early registration: $200 USD</p>
-
-      <div class="payment-step">
-        <span class="payment-step-number">Step 1</span>
-        <h4>SACP Membership — $50</h4>
-        <p>Complete your current SACP membership payment first.</p>
-
-        <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank" class="paypal-membership-form membership-inline-form">
-          <input type="hidden" name="cmd" value="_s-xclick">
-          <input type="hidden" name="hosted_button_id" value="CP83D5M6VGW8N">
-          <input type="hidden" name="on0" value="Membership">
-          <select name="os0" aria-label="Membership category">
-            <option value="Regular" selected>Regular $50.00 USD</option>
-          </select>
-          <input type="hidden" name="currency_code" value="USD">
-          <input type="image"
-                 src="https://www.paypalobjects.com/en_US/i/btn/btn_cart_SM.gif"
-                 border="0" name="submit"
-                 alt="Pay Regular SACP Membership Dues">
-        </form>
-      </div>
-
-      <div class="payment-step early-registration-payment">
-        <span class="payment-step-number">Step 2</span>
-        <h4>Early Conference Registration — $150</h4>
-        <p>After completing membership payment, use the Checkout button below to pay the early registration fee.</p>
-        <p><strong>Checkout — Early Registration (Regular)</strong></p>
-        <div id="paypal-container-34KPUXUHQBFAC"></div>
-        <script>
-          paypal.HostedButtons({
-            hostedButtonId: "34KPUXUHQBFAC",
-          }).render("#paypal-container-34KPUXUHQBFAC")
-        </script>
-      </div>
-    </div>
-
-    <div id="student-presenter" class="registration-panel">
-      <h4>Student / Emeritus Presenter</h4>
-      <p class="payment-total">Total required for early registration: $60 USD</p>
-
-      <div class="payment-step">
-        <span class="payment-step-number">Step 1</span>
-        <h4>SACP Membership — $30</h4>
-        <p>Complete your current SACP membership payment first.</p>
-
-        <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank" class="paypal-membership-form membership-inline-form">
-          <input type="hidden" name="cmd" value="_s-xclick">
-          <input type="hidden" name="hosted_button_id" value="CP83D5M6VGW8N">
-          <input type="hidden" name="on0" value="Membership">
-          <select name="os0" aria-label="Membership category">
-            <option value="Student" selected>Student $30.00 USD</option>
-            <option value="Emeritus">Emeritus $30.00 USD</option>
-          </select>
-          <input type="hidden" name="currency_code" value="USD">
-          <input type="image"
-                 src="https://www.paypalobjects.com/en_US/i/btn/btn_cart_SM.gif"
-                 border="0" name="submit"
-                 alt="Pay Student or Emeritus SACP Membership Dues">
-        </form>
-      </div>
-
-      <div class="payment-step early-registration-payment">
-        <span class="payment-step-number">Step 2</span>
-        <h4>Early Conference Registration — $30</h4>
-        <p>After completing membership payment, use the Checkout button below to pay the early registration fee.</p>
-        <p><strong>Checkout — Early Registration (Student / Emeritus)</strong></p>
-        <div id="paypal-container-95E6MM5C8QK84"></div>
-        <script>
-          paypal.HostedButtons({
-            hostedButtonId: "95E6MM5C8QK84",
-          }).render("#paypal-container-95E6MM5C8QK84")
-        </script>
-      </div>
-    </div>
-
-    <div id="attendee-only" class="registration-panel">
-      <h4>Non-presenting Attendee</h4>
-      <p>You may register for the conference without submitting a paper. SACP membership is not required for this registration path.</p>
-
-      <div class="registration-payment-options early-registration-payment">
-        <div class="registration-payment-option">
-          <h4>Regular</h4>
-          <p class="fee">$150 USD</p>
-          <p><strong>Checkout</strong></p>
-          <div id="paypal-container-34KPUXUHQBFAC-attendee"></div>
-          <script>
-            paypal.HostedButtons({
-              hostedButtonId: "34KPUXUHQBFAC",
-            }).render("#paypal-container-34KPUXUHQBFAC-attendee")
-          </script>
-        </div>
-
-        <div class="registration-payment-option">
-          <h4>Student / Emeritus</h4>
-          <p class="fee">$30 USD</p>
-          <p><strong>Checkout</strong></p>
-          <div id="paypal-container-95E6MM5C8QK84-attendee"></div>
-          <script>
-            paypal.HostedButtons({
-              hostedButtonId: "95E6MM5C8QK84",
-            }).render("#paypal-container-95E6MM5C8QK84-attendee")
-          </script>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  
-  <div id="registration-phase-banner" class="registration-phase-banner">
-    <strong>Registration status:</strong> <span id="registration-phase-text">Checking current registration period…</span>
-  </div>
-
-  <div id="late-registration-placeholder" class="late-registration-placeholder">
-    <h4>Late Registration</h4>
-    <p>Late registration is now in effect.</p>
-    <p><strong>Regular:</strong> $200 USD<br><strong>Student / Emeritus:</strong> $50 USD</p>
-    <p>Late-registration PayPal payment buttons will appear here once they are provided.</p>
-  </div>
-
-  <div id="registration-closed-message" class="registration-closed-message">
-    <h4>Registration Closed</h4>
-    <p>The conference registration period has ended.</p>
-  </div>
-
-<div class="notice" style="margin-top:22px">
-    <strong>Checkout:</strong> The Early Registration buttons above use the official SACP PayPal Hosted Buttons supplied for the 2027 conference. Payment methods, including PayPal where available, are selected within the checkout process.
-  </div>
-
-  <div class="notice" style="margin-top:22px">
-    <strong>Early-registration deadline:</strong> February 28, 2027 ·
-    <strong>Late-registration period:</strong> March 1–May 7, 2027 ·
-    <strong>Final presenter registration deadline:</strong> May 7, 2027
-    <br>
-    Accepted presenters who have not completed conference registration by <strong>May 7, 2027</strong> may be removed from the conference program.
-    <br>
-    <strong>Wise payments:</strong> Those paying via Wise must contact the SACP Treasurer.
-  </div>
-
+<div id="registration-phase-banner" class="registration-phase-banner" role="status"><strong>Registration status:</strong> <span id="registration-phase-text">Checking current registration period…</span></div><div id="registration-flow" class="registration-flow" hidden><div class="registration-choice-grid" aria-label="Participation category">
+<button type="button" class="registration-choice" data-target="regular-presenter" aria-pressed="false"><h4>Regular Presenter</h4><p>Registration $150 · Membership $50 if needed</p></button>
+<button type="button" class="registration-choice" data-target="student-presenter" aria-pressed="false"><h4>Student / Emeritus Presenter</h4><p>Registration $30 · Membership $30 if needed</p></button>
+<button type="button" class="registration-choice" data-target="attendee-only" aria-pressed="false"><h4>Non-presenting Attendee</h4><p>Conference registration only</p></button></div><div id="regular-presenter" class="registration-panel" data-presenter="true" data-fee="150" data-membership="50">
+<h4>Regular Presenter</h4><p class="reg-deadline">Registration deadline: February 28, 2027 (KST)</p>
+<div class="presenter-registration-closed notice" hidden>Presenter registration is closed. Late registration is for non-presenting attendees only.</div>
+<div class="presenter-content"><div class="reg-layout"><div><fieldset class="reg-field"><legend>1. SACP membership status</legend>
+<label><input type="radio" name="regular-presenter-status" value="current"> I am already a current SACP member</label>
+<label><input type="radio" name="regular-presenter-status" value="renew"> I need to obtain or renew my membership</label></fieldset>
+<div class="member-action" hidden><form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank" class="paypal-membership-form membership-inline-form">
+<input type="hidden" name="cmd" value="_s-xclick"><input type="hidden" name="hosted_button_id" value="CP83D5M6VGW8N"><input type="hidden" name="on0" value="Membership"><input type="hidden" name="currency_code" value="USD">
+<label>Membership category<select name="os0"><option value="Regular">Regular $50.00 USD</option></select></label><button type="submit" class="btn primary reg-pay">Pay Membership Fee — $50</button></form><p class="reg-help">Opens the existing SACP PayPal membership cart. Complete payment before proceeding to conference registration.</p></div>
+<div class="reg-next" hidden><h4>2. Conference registration</h4><p class="reg-help">If membership payment is required, complete it first.</p><a class="btn primary reg-pay registration-pay" target="_blank" rel="noopener" data-rate="regular">Pay Registration Fee — $150</a></div></div>
+<div class="reg-summary"><h4>Payment summary</h4><table><tbody><tr><td>Conference registration</td><td>$150</td></tr><tr><td>SACP membership</td><td class="member-amount">$50 if needed</td></tr><tr class="reg-total"><th>Total (USD)</th><th class="total-amount">$150–$200</th></tr></tbody></table><p class="reg-help">Membership and conference registration are separate payments. Membership status and registration are subject to SACP verification.</p></div></div></div></div><div id="student-presenter" class="registration-panel" data-presenter="true" data-fee="30" data-membership="30">
+<h4>Student / Emeritus Presenter</h4><p class="reg-deadline">Registration deadline: February 28, 2027 (KST)</p>
+<div class="presenter-registration-closed notice" hidden>Presenter registration is closed. Late registration is for non-presenting attendees only.</div>
+<div class="presenter-content"><div class="reg-layout"><div><fieldset class="reg-field"><legend>1. SACP membership status</legend>
+<label><input type="radio" name="student-presenter-status" value="current"> I am already a current SACP member</label>
+<label><input type="radio" name="student-presenter-status" value="renew"> I need to obtain or renew my membership</label></fieldset>
+<div class="member-action" hidden><form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank" class="paypal-membership-form membership-inline-form">
+<input type="hidden" name="cmd" value="_s-xclick"><input type="hidden" name="hosted_button_id" value="CP83D5M6VGW8N"><input type="hidden" name="on0" value="Membership"><input type="hidden" name="currency_code" value="USD">
+<label>Membership category<select name="os0"><option value="Student">Student $30.00 USD</option><option value="Emeritus">Emeritus $30.00 USD</option></select></label><button type="submit" class="btn primary reg-pay">Pay Membership Fee — $30</button></form><p class="reg-help">Opens the existing SACP PayPal membership cart. Complete payment before proceeding to conference registration.</p></div>
+<div class="reg-next" hidden><h4>2. Conference registration</h4><p class="reg-help">If membership payment is required, complete it first.</p><a class="btn primary reg-pay registration-pay" target="_blank" rel="noopener" data-rate="discount">Pay Registration Fee — $30</a></div></div>
+<div class="reg-summary"><h4>Payment summary</h4><table><tbody><tr><td>Conference registration</td><td>$30</td></tr><tr><td>SACP membership</td><td class="member-amount">$30 if needed</td></tr><tr class="reg-total"><th>Total (USD)</th><th class="total-amount">$30–$60</th></tr></tbody></table><p class="reg-help">Membership and conference registration are separate payments. Membership status and registration are subject to SACP verification.</p></div></div></div></div><div id="attendee-only" class="registration-panel"><h4>Non-presenting Attendee</h4><p class="reg-deadline">Final online deadline: May 7, 2027 (KST) · Subject to capacity</p><div class="reg-layout"><div><fieldset class="reg-field"><legend>Select your registration type</legend><label><input type="radio" name="attendee-rate" value="regular"> Regular <span id="regular-rate">$150</span></label><label><input type="radio" name="attendee-rate" value="discount"> Student / Emeritus <span id="discount-rate">$30</span></label></fieldset><a id="attendee-pay" class="btn primary reg-pay" target="_blank" rel="noopener" hidden>Pay Registration Fee</a><p id="late-payment-note" class="reg-help" hidden>Online late-registration checkout is not yet available. Please contact the <a class="contact-link" href="mailto:mikedufresne2013@yahoo.com">SACP Treasurer</a>.</p></div><div class="reg-summary"><h4>Payment summary</h4><table><tbody><tr><td>Conference registration</td><td id="attendee-fee">—</td></tr><tr><td>SACP membership</td><td>Not required</td></tr><tr class="reg-total"><th>Total (USD)</th><th id="attendee-total">—</th></tr></tbody></table></div></div></div></div><div id="registration-closed-message" class="registration-closed-message"><h4>Registration Closed</h4><p>The final online registration deadline was May 7, 2027.</p></div><div class="notice"><strong>Payment information:</strong> Payments open on PayPal. Available payment methods are shown at checkout. A payment is not by itself confirmation of acceptance or registration status.<br><strong>Wise payments:</strong> Contact the SACP Treasurer at <a class="contact-link" href="mailto:mikedufresne2013@yahoo.com">mikedufresne2013@yahoo.com</a>.</div><div class="notice"><strong>Early-registration deadline:</strong> February 28, 2027 · <strong>Late-registration period:</strong> March 1–May 7, 2027 · <strong>Final online registration deadline:</strong> May 7, 2027.<br><strong>Presenter registration deadline:</strong> February 28, 2027. Late registration is for non-presenting attendees only, subject to available capacity.</div>
   <div class="registration-clock">
     <strong>Conference registration time:</strong>
     <span id="seoul-current-time">Loading Seoul time…</span><br>
     Deadlines are calculated in <strong>Korea Standard Time (Asia/Seoul, UTC+9)</strong>.
-    Early registration ends on <strong>February 28, 2027 at 11:59:59 PM KST</strong>.
-    Late registration runs from <strong>March 1, 2027 at 12:00:00 AM KST</strong> through
-    <strong>May 7, 2027 at 11:59:59 PM KST</strong>.
+    Early registration and <strong>accepted presenter registration</strong> end on <strong>February 28, 2027 at 11:59:59 PM KST</strong>.
+    Late registration for <strong>non-presenting attendees only</strong> runs from <strong>March 1, 2027 at 12:00:00 AM KST</strong> through
+    <strong>May 7, 2027 at 11:59:59 PM KST</strong>, subject to available capacity.
   </div>
 </div>
 </section>
@@ -507,14 +387,14 @@ section[id],.dates-wrap[id],.summary-col[id]{scroll-margin-top:98px}
 <div class="calendar-modal" id="calendarModal" role="dialog" aria-modal="true" aria-labelledby="calendarTitle" hidden>
   <div class="calendar-dialog">
     <div class="calendar-dialog-head">
-      <div><h2 id="calendarTitle">Add SACP 2027 important dates</h2><div style="font-size:12px;color:var(--gold);font-weight:800;text-transform:uppercase;margin-top:4px">6 important dates · 2026–2027</div></div>
+      <div><h2 id="calendarTitle">Add SACP 2027 important dates</h2><div style="font-size:12px;color:var(--gold);font-weight:800;text-transform:uppercase;margin-top:4px">7 important dates · 2026–2027</div></div>
       <button class="calendar-close" id="closeCalendar" type="button" aria-label="Close calendar options">×</button>
     </div>
     <div class="calendar-event"><strong>All SACP 2027 Important Dates</strong><br>Proposal & Graduate Essay Deadlines · Acceptance Notification · Registration Deadlines · Conference</div>
-    <p class="calendar-note">Choose your calendar. Apple/iPhone Calendar receives all six dates in one calendar file. Google Calendar opens six pre-filled event pages; save each event to add all dates.</p>
+    <p class="calendar-note">Choose your calendar. Apple/iPhone Calendar receives all seven events in one calendar file. Google Calendar opens seven pre-filled event pages; save each event to add all dates.</p>
     <div class="calendar-actions">
-      <button type="button" class="btn primary" id="downloadIcs" aria-label="Add all six SACP 2027 dates to iPhone or Apple Calendar"> Add All to iPhone / Apple Calendar</button>
-      <button type="button" class="btn secondary" id="googleCalendar" aria-label="Open all six SACP 2027 dates in Google Calendar">Add All to Google Calendar</button>
+      <button type="button" class="btn primary" id="downloadIcs" aria-label="Add all seven SACP 2027 dates to iPhone or Apple Calendar"> Add All to iPhone / Apple Calendar</button>
+      <button type="button" class="btn secondary" id="googleCalendar" aria-label="Open all seven SACP 2027 dates in Google Calendar">Add All to Google Calendar</button>
     </div>
     <div class="calendar-status" id="calendarStatus" aria-live="polite"></div>
   </div>
@@ -535,8 +415,10 @@ section[id],.dates-wrap[id],.summary-col[id]{scroll-margin-top:98px}
   const events = [
     { id:'proposal-deadline', title:'SACP 2027 — Proposal Deadline', start:'20261115', end:'20261116', location:'', details:'Proposal deadline for SACP 2027. ' + commonDescription, alarms:['-P7D','-P1D'] },
     { id:'graduate-essay-deadline', title:'SACP 2027 — Graduate Essay Deadline', start:'20261115', end:'20261116', location:'', details:'Graduate Essay Deadline for SACP 2027. ' + commonDescription, alarms:['-P7D','-P1D'] },
-    { id:'acceptance-notification', title:'SACP 2027 — Notification of Acceptance', start:'20261218', end:'20261219', location:'', details:'Notification of Acceptance for SACP 2027. ' + commonDescription, alarms:['-P1D'] },    { id:'early-registration', title:'SACP 2027 — Early Registration Deadline', start:'20270228', end:'20270301', location:'', details:'Early Registration Deadline for SACP 2027. ' + commonDescription, alarms:['-P7D','-P1D'] },
-    { id:'presenter-registration', title:'SACP 2027 — Final Presenter Registration', start:'20270507', end:'20270508', location:'', details:'Final Presenter Registration deadline for SACP 2027. ' + commonDescription, alarms:['-P7D','-P1D'] },
+    { id:'acceptance-notification', title:'SACP 2027 — Notification of Acceptance', start:'20261218', end:'20261219', location:'', details:'Notification of Acceptance for SACP 2027. ' + commonDescription, alarms:['-P1D'] },
+    { id:'early-and-presenter-deadline', title:'SACP 2027 — Early & Presenter Registration Deadline', start:'20270228', end:'20270301', location:'', details:'Early registration deadline. Accepted presenters must obtain or renew SACP membership and complete conference registration by February 28, 2027. Failure to meet both requirements may result in withdrawal of acceptance and removal from the conference program. ' + commonDescription, alarms:['-P7D','-P1D'] },
+    { id:'late-registration-start', title:'SACP 2027 — Late Registration Opens (Non-presenting Attendees Only)', start:'20270301', end:'20270302', location:'', details:'Late registration for non-presenting attendees opens March 1 and runs through May 7, 2027, subject to available capacity. Accepted presenter registration closed February 28. ' + commonDescription, alarms:['-P1D'] },
+    { id:'final-online-registration', title:'SACP 2027 — Final Online Registration Deadline (Non-presenting Attendees)', start:'20270507', end:'20270508', location:'', details:'Final online registration deadline for non-presenting attendees, subject to available capacity. Presenter registration closed February 28, 2027. ' + commonDescription, alarms:['-P7D','-P1D'] },
     { id:'conference', title:'SACP 59th Annual Conference — Embodiment and Agency Across Texts and Traditions', start:'20270604', end:'20270608', location:commonLocation, details:commonDescription, alarms:['-P31D','-P7D','-P1D'] }
   ];
 
@@ -648,7 +530,7 @@ section[id],.dates-wrap[id],.summary-col[id]{scroll-margin-top:98px}
       a.click();
       a.remove();
       setTimeout(function(){ URL.revokeObjectURL(url); }, 3000);
-      if(status) status.textContent = 'All six SACP 2027 dates are included in one Apple Calendar file.';
+      if(status) status.textContent = 'All seven SACP 2027 events are included in one Apple Calendar file.';
     });
   }
 
@@ -661,7 +543,7 @@ section[id],.dates-wrap[id],.summary-col[id]{scroll-margin-top:98px}
       });
       if(status){
         status.textContent = opened === events.length
-          ? 'Six Google Calendar event pages opened. Save each event to add all dates.'
+          ? 'Seven Google Calendar event pages opened. Save each event to add all dates.'
           : 'Your browser blocked some Google Calendar windows. Please allow pop-ups for this site and click again.';
       }
     });
@@ -767,81 +649,45 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 <script>
-document.addEventListener('DOMContentLoaded', function(){
-  const choices = document.querySelectorAll('.registration-choice');
-  const panels = document.querySelectorAll('.registration-panel');
-
-  choices.forEach(function(choice){
-    choice.addEventListener('click', function(){
-      const target = choice.getAttribute('data-target');
-
-      choices.forEach(function(c){ c.classList.remove('active'); });
-      panels.forEach(function(p){ p.classList.remove('active'); });
-
-      choice.classList.add('active');
-      const panel = document.getElementById(target);
-      if(panel){
-        panel.classList.add('active');
-        panel.scrollIntoView({behavior:'smooth', block:'nearest'});
-      }
-    });
-  });
-});
-</script>
-
-
-<script>
 (function(){
-  const EARLY_END = Date.UTC(2027, 1, 28, 14, 59, 59);
-  const LATE_START = Date.UTC(2027, 1, 28, 15, 0, 0);
-  const LATE_END = Date.UTC(2027, 4, 7, 14, 59, 59);
-
-  function formatSeoulTime(date){
-    return new Intl.DateTimeFormat('en-US', {
-      timeZone: 'Asia/Seoul',
-      year: 'numeric',
-      month: 'long',
-      day: 'numeric',
-      weekday: 'long',
-      hour: '2-digit',
-      minute: '2-digit',
-      second: '2-digit',
-      hour12: true,
-      timeZoneName: 'short'
-    }).format(date);
-  }
-
-  function updateRegistrationPhase(){
-    const now = new Date();
-    const nowMs = now.getTime();
-    const clock = document.getElementById('seoul-current-time');
-    if(clock) clock.textContent = formatSeoulTime(now);
-
-    const phaseText = document.getElementById('registration-phase-text');
-    const earlyBlocks = document.querySelectorAll('.early-registration-payment');
-    const lateBox = document.getElementById('late-registration-placeholder');
-    const closedBox = document.getElementById('registration-closed-message');
-
-    earlyBlocks.forEach(el => el.style.display = '');
-    if(lateBox) lateBox.style.display = 'none';
-    if(closedBox) closedBox.style.display = 'none';
-
-    if(nowMs <= EARLY_END){
-      if(phaseText) phaseText.textContent = 'Early Registration is currently open.';
-    } else if(nowMs >= LATE_START && nowMs <= LATE_END){
-      earlyBlocks.forEach(el => el.style.display = 'none');
-      if(lateBox) lateBox.style.display = 'block';
-      if(phaseText) phaseText.textContent = 'Late Registration is currently in effect.';
-    } else {
-      earlyBlocks.forEach(el => el.style.display = 'none');
-      if(closedBox) closedBox.style.display = 'block';
-      if(phaseText) phaseText.textContent = 'Registration is closed.';
-    }
-  }
-
-  updateRegistrationPhase();
-  setInterval(updateRegistrationPhase, 1000);
+ const LATE_START=Date.UTC(2027,1,28,15), END=Date.UTC(2027,4,7,15);
+ // Confirm these derived early payment URLs with SACP before production deployment.
+ const LINKS={early:{regular:'https://www.paypal.com/ncp/payment/34KPUXUHQBFAC',discount:'https://www.paypal.com/ncp/payment/95E6MM5C8QK84'},late:{regular:'',discount:''}};
+ const $=id=>document.getElementById(id);
+ const choices=[...document.querySelectorAll('.registration-choice')], panels=[...document.querySelectorAll('.registration-panel')];
+ let phase='';
+ function sync(){
+  panels.filter(p=>p.dataset.presenter).forEach(p=>{
+   const status=p.querySelector('input[type=radio]:checked')?.value;
+   const renew=status==='renew', fee=Number(p.dataset.fee), mem=Number(p.dataset.membership);
+   p.querySelector('.member-action').hidden=!renew;
+   p.querySelector('.reg-next').hidden=!status;
+   p.querySelector('.member-amount').textContent=status?(renew?'$'+mem:'$0'):'$'+mem+' if needed';
+   p.querySelector('.total-amount').textContent=status?'$'+(fee+(renew?mem:0)):'$'+fee+'–$'+(fee+mem);
+   const link=p.querySelector('.registration-pay'); if(phase==='early') link.href=LINKS.early[link.dataset.rate]; else link.removeAttribute('href');
+  });
+  const rate=document.querySelector('input[name=attendee-rate]:checked')?.value;
+  const fees=phase==='late'?{regular:200,discount:50}:{regular:150,discount:30};
+  $('regular-rate').textContent='$'+fees.regular; $('discount-rate').textContent='$'+fees.discount;
+  $('attendee-fee').textContent=$('attendee-total').textContent=rate?'$'+fees[rate]:'—';
+  const url=phase!=='closed'&&rate?LINKS[phase]?.[rate]:'';
+  $('attendee-pay').hidden=!url; if(url){$('attendee-pay').href=url;$('attendee-pay').textContent='Pay Registration Fee — $'+fees[rate];}else $('attendee-pay').removeAttribute('href');
+  $('late-payment-note').hidden=phase!=='late'||!rate||!!url;
+ }
+ function tick(){
+  const now=new Date(); $('seoul-current-time').textContent=new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Seoul',dateStyle:'full',timeStyle:'long'}).format(now);
+  const next=now.getTime()<LATE_START?'early':now.getTime()<END?'late':'closed'; if(next===phase)return; phase=next;
+  $('registration-flow').hidden=phase==='closed'; $('registration-closed-message').style.display=phase==='closed'?'block':'none';
+  $('registration-phase-text').textContent=phase==='early'?'Early registration is open. Presenter deadline: February 28, 2027.':phase==='late'?'Presenter registration is closed. Late registration for non-presenting attendees only, subject to capacity.':'Conference registration is closed.';
+  choices.forEach(c=>{const disabled=phase==='closed'||(phase==='late'&&c.dataset.target!=='attendee-only');c.disabled=disabled;if(disabled){c.classList.remove('active');c.setAttribute('aria-pressed','false');$(c.dataset.target).classList.remove('active');}});
+  panels.filter(p=>p.dataset.presenter).forEach(p=>{p.querySelector('.presenter-content').hidden=phase!=='early';p.querySelector('.presenter-registration-closed').hidden=phase==='early';});
+  sync();
+ }
+ choices.forEach(c=>c.addEventListener('click',()=>{tick();if(c.disabled)return;choices.forEach(x=>{x.classList.toggle('active',x===c);x.setAttribute('aria-pressed',String(x===c));});panels.forEach(p=>p.classList.toggle('active',p.id===c.dataset.target));sync();}));
+ document.querySelectorAll('.registration-panel input[type=radio]').forEach(x=>x.addEventListener('change',sync));
+ document.querySelectorAll('.registration-panel form').forEach(f=>f.addEventListener('submit',e=>{tick();if(phase!=='early')e.preventDefault();}));
+ document.querySelectorAll('.registration-pay,#attendee-pay').forEach(a=>a.addEventListener('click',e=>{tick();if(!a.hasAttribute('href')||a.closest('[hidden]'))e.preventDefault();}));
+ tick();setInterval(tick,1000);
 })();
 </script>
-
 </body></html>
